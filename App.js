@@ -381,7 +381,7 @@ function normalizeStateData(raw){
   if(!data._deleted||typeof data._deleted!=="object")data._deleted={};
   return data;
 }
-const GOOGLE_SHEETS_API_URL="https://script.google.com/macros/s/AKfycbwNIrrPeYK_RIgBLhHiHDSytkkJN8pVLygyzpFgSONQSzxn2MI3u4P-sJ6OvJgsruNkMg/exec";
+const GOOGLE_SHEETS_API_URL="https://script.google.com/macros/s/AKfycbyzOr__G7eolwgUP_KJ7IH-CyOP9IWtfiVCC_y1XHpa6MfTQfcvT10MYcx9vfnj9ZAgSg/exec";
 const API_MESSAGE_CHANNEL="OKCENTER_SHEETS_API";
 const cloudMode=/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec(?:\?.*)?$/.test(GOOGLE_SHEETS_API_URL);
 const COLLECTIONS=["operations","employees","medical","inventory","stockIn","stockOut","requests","notaDinas"];
