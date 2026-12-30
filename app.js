@@ -356,7 +356,7 @@ function normalizeStateData(raw){
   if(!data.notaDinas.length)data.notaDinas=createDefaultNotaDinas();
   return data;
 }
-const GOOGLE_SHEETS_API_URL="https://script.google.com/macros/s/AKfycbzSb4Xx-wPV2zXe-1J6S0bj8Z6zEmUQ49-9DCLsDYT4VJ4GEpAZ8XT-_Ddld6Rw670_/exec";
+const GOOGLE_SHEETS_API_URL="https://script.google.com/macros/s/AKfycby2VnhJuYn3PAQyrnzPDAr_T_LKWvcO3YwNecUvLkWkskoh_6sTNxnYhGjkA7oZu1lIvg/exec";
 const API_MESSAGE_CHANNEL="OKCENTER_SHEETS_API";
 const cloudMode=/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec(?:\?.*)?$/.test(GOOGLE_SHEETS_API_URL);
 let cloudReady=false;
