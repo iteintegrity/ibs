@@ -395,8 +395,8 @@ function renderLogin(){
   $("#loginForm").onsubmit=e=>{
     e.preventDefault();
     let pin=inputs.map(x=>x.value).join("");
-    if(pin==="0809"){sessionStorage.setItem(AUTH_KEY,"2");sessionStorage.setItem(ROLE_KEY,"admin");location.reload()}
-    else if(pin==="2345"){sessionStorage.setItem(AUTH_KEY,"3");sessionStorage.setItem(ROLE_KEY,"user");location.reload()}
+    if(pin==="0809"){sessionStorage.setItem(AUTH_KEY,"1");sessionStorage.setItem(ROLE_KEY,"admin");location.reload()}
+    else if(pin==="2345"){sessionStorage.setItem(AUTH_KEY,"1");sessionStorage.setItem(ROLE_KEY,"user");location.reload()}
     else{inputs.forEach(x=>x.value="");inputs[0].focus()}
   };
 }
